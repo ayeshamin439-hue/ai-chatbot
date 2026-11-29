@@ -1,0 +1,111 @@
+.sidebar {
+    width: 290px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    background: var(--glass);
+    backdrop-filter: blur(18px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow);
+    height: calc(100vh - 72px);
+    position: sticky;
+    top: 72px;
+    flex-shrink: 0;
+
+}
+
+
+.new-chat-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background:linear-gradient(135deg,var(--primary), #8b5cf6);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    transition: var(--transition);
+
+}
+
+.new-chat-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, .35);
+
+}
+
+.chat-list {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.chat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-radius: 14px;
+    transition: var(--transition);
+    cursor: pointer;
+
+}
+
+.chat-item:hover {
+    background: var(--glass-hover);
+
+}
+
+.chat-item.active {
+    background: linear-gradient(135deg,  rgba(99, 102, 241, .45), rgba(139, 92, 246, .35));
+    border: 1px solid rgba(255, 255, 255, .12);
+
+}
+
+.chat-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    overflow: hidden;
+
+}
+
+.chat-icon {
+    font-size: 18px;
+    flex-shrink: 0;
+
+}
+
+.chat-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--text);
+    font-size: 14px;
+
+}
+
+.delete-btn {
+    opacity: 0;
+    border: none;
+    background: none;
+    color: var(--text-muted);
+    transition: var(--transition);
+
+}
+
+.chat-item:hover .delete-btn {
+    opacity: 1;
+
+}
+
+.delete-btn:hover {
+    transform: scale(1.15);
+    color: #ef4444;
+
+}

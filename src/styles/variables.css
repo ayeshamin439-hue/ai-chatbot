@@ -1,0 +1,43 @@
+:root {
+
+    /* Primary */
+    --primary: #5b6cff;
+    --primary-hover: #4656f3;
+
+    /* Background */
+    --bg: #0f172a;
+    --bg-secondary: #1e293b;
+
+    /* Glass */
+    --glass: rgba(255, 255, 255, .08);
+    --glass-hover: rgba(255, 255, 255, .12);
+    --glass-border: rgba(255, 255, 255, .12);
+
+    /* Text */
+    --text: #ffffff;
+    --text-light: #cbd5e1;
+    --text-muted: #94a3b8;
+
+    /* Shadows */
+    --shadow: --shadow:0 12px 30px rgba(15, 23, 42, .08);
+
+    /* Radius */
+    --radius-sm: 12px;
+    --radius: 20px;
+    --radius-lg: 28px;
+
+    /* Animation */
+    --transition: .25s ease;
+}
+
+.dark {
+    --bg: #f4f7fb;
+    --bg-secondary: #eef2f7;
+    --glass: rgba(255, 255, 255, .78);
+    --glass-hover: rgba(255, 255, 255, .95);
+    --glass-border: rgba(15, 23, 42, .08);
+    --text: #111827;
+    --text-light: #4b5563;
+    --text-muted: #9ca3af;
+
+}

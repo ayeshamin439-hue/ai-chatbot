@@ -1,0 +1,66 @@
+.empty-chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.empty-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 42px;
+    background: linear-gradient(135deg, var(--primary), #8b5cf6);
+    margin-bottom: 24px;
+    box-shadow: 0 20px 40px rgba(99, 102, 241, .3);
+
+}
+
+.empty-chat h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+
+}
+
+.empty-chat p {
+    color: var(--text-muted);
+    max-width: 520px;
+    margin-bottom: 40px;
+    line-height: 1.6;
+
+}
+
+.suggestion-grid {
+    width: 100%;
+    max-width: 700px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+
+}
+
+.suggestion-card {
+    padding: 18px;
+    border-radius: 18px;
+    border: 1px solid var(--glass-border);
+    background: var(--glass);
+    color: var(--text);
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: left;
+
+}
+
+.suggestion-card:hover {
+    transform: translateY(-4px);
+    background: var(--glass-hover);
+    border-color: var(--primary);
+
+}

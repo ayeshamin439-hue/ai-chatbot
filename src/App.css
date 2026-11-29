@@ -1,0 +1,10 @@
+.app {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: radial-gradient(circle at top left,
+            #1e293b,
+            #020617 70%);
+
+}
